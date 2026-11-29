@@ -224,7 +224,7 @@ function renderChart() {
 
         const height = day.minutes === 0
             ? 3
-            : (day.minutes / maxMinutes) * 90;
+            : (day.minutes / maxMinutes) * 60;
 
         bar.style.height = `${height}px`;
 
