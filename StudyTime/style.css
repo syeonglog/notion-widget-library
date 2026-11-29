@@ -48,10 +48,11 @@ body {
     margin: 0;
     padding: 0;
     width: 100%;
-    overflow-x: hidden;
+    box-sizing: border-box;
 }
 
 body {
+    padding: 2px; /* 테두리가 잘리지 않도록 여백 추가 */
     font-family: Arial, sans-serif;
     font-weight: 400;
     color: var(--text-main);
@@ -84,8 +85,9 @@ input:focus-visible {
 
 .widget {
     width: 100%;
-    max-width: 100%;
+    max-width: 700px;
 
+    margin: 0 auto;
     padding: 18px 16px;
 
     background: var(--bg-main);
