@@ -10,13 +10,13 @@
     --bg-input: #FFFFFF;
 
     /* Navy */
-    --navy: #26354B;
+    --navy: #795D56;
 
     /* Beige */
-    --beige: #B0A695;
+    --beige: #FCECE5;
 
     /* Text */
-    --text-main: #26354B;
+    --text-main: #795D56;
     --text-sub: #969696;
     --text-muted: #B5B5B5;
     --text-on-dark: #FFFFFF;
@@ -26,8 +26,8 @@
     --border-input: #DDDDDD;
 
     /* Chart */
-    --chart-bar: #B0A695;
-    --chart-active: #26354B;
+    --chart-bar: #FCECE5;
+    --chart-active: #795D56;
     --chart-line: #E8E8E8;
 
     /* Delete */
