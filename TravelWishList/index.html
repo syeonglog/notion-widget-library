@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Postcards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="widget">
+
+        <!-- 제목 및 추가 버튼 -->
+        <header class="header">
+            <h1>Little Postcards</h1>
+            <button type="button" id="addBtn" class="add-btn">+</button>
+        </header>
+
+        <!-- 국내 / 해외 탭 -->
+        <nav class="tabs">
+            <button type="button" class="tab active" data-type="domestic">
+                국내 여행
+            </button>
+            <button type="button" class="tab" data-type="overseas">
+                해외 여행
+            </button>
+        </nav>
+
+        <!-- 여행지 목록 -->
+        <div class="travel-content">
+
+            <section class="travel-section">
+                <div class="section-header">
+                    <h2>♡ Wish List</h2>
+                    <span class="count" id="wishCount">0 places</span>
+                </div>
+
+                <div class="card-grid" id="wishList"></div>
+            </section>
+
+            <section class="travel-section">
+                <div class="section-header">
+                    <h2>✓ Visited</h2>
+                    <span class="count" id="visitedCount">0 places</span>
+                </div>
+
+                <div class="card-grid" id="visitedList"></div>
+            </section>
+
+        </div>
+
+        <!-- 하단 문구 -->
+        <footer class="footer">
+            Memories from everywhere.
+        </footer>
+
+        <!-- 여행지 추가 및 수정 -->
+        <div class="modal" id="travelModal" hidden>
+
+            <form class="modal-content" id="travelForm">
+
+                <div class="modal-header">
+                    <h2 id="modalTitle">Add a place</h2>
+                    <button type="button" id="closeBtn" class="close-btn">×</button>
+                </div>
+
+                <label for="travelType">여행 구분</label>
+                <select id="travelType">
+                    <option value="domestic">국내 여행</option>
+                    <option value="overseas">해외 여행</option>
+                </select>
+
+                <label for="travelName">여행지</label>
+                <input
+                    type="text"
+                    id="travelName"
+                    placeholder="가고 싶은 여행지"
+                    maxlength="50"
+                    required
+                >
+
+                <label for="travelEmoji">이모지</label>
+                <input
+                    type="text"
+                    id="travelEmoji"
+                    placeholder="예: 🌷"
+                    maxlength="20"
+                >
+
+                <label for="travelMemo">메모</label>
+                <textarea
+                    id="travelMemo"
+                    placeholder="가고 싶은 이유, 하고 싶은 것..."
+                    rows="3"
+                ></textarea>
+
+                <label class="visited-label">
+                    <input type="checkbox" id="travelVisited">
+                    다녀온 여행지
+                </label>
+
+                <div id="dateField" hidden>
+                    <label for="travelDate">방문 날짜</label>
+                    <input type="date" id="travelDate">
+                </div>
+
+                <div class="form-buttons">
+                    <button type="button" id="deleteBtn" class="delete-btn" hidden>
+                        삭제
+                    </button>
+
+                    <button type="submit" class="save-btn">
+                        저장
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
